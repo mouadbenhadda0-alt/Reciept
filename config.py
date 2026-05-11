@@ -1,4 +1,4 @@
-DISCORD_TOKEN = "MTUwMzQzMDM3ODIyMjkxNTcyNQ.GX5sC7.n_NlZFPQhGs-YobrmeQ86WvKgcluTZG74X4Rh8"
+DISCORD_TOKEN = "MTUwMzQzMDM3ODIyMjkxNTcyNQ.G6W-sy.lWCl49IeDujRW3DCPxr8l-mthuELVqc-PU_ZO4"
 
 HANDLER = {
     "apple": "🍎 Apple (Email-Bon)",
